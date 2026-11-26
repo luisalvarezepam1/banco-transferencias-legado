@@ -4,7 +4,7 @@ Módulo de transferencias de un **banco ficticio**, con su pantalla web y su API
 
 > Todos los datos son inventados. No representa a ningún banco, cliente ni cuenta real.
 
-**En Azure:** https://app-bancolegado-439f6a.azurewebsites.net · API: [/api/salud](https://app-bancolegado-439f6a.azurewebsites.net/api/salud)
+**En Azure:** https://app-bancolegado-165955.azurewebsites.net · API: [/api/salud](https://app-bancolegado-165955.azurewebsites.net/api/salud)
 
 ## Qué hace
 
