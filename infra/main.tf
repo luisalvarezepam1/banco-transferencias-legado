@@ -55,6 +55,25 @@ resource "azurerm_linux_web_app" "app" {
   https_only          = true
   tags                = local.tags
 
+  # Recomendaciones de Defender: identidad administrada y logs de diagnóstico.
+  identity {
+    type = "SystemAssigned"
+  }
+
+  logs {
+    detailed_error_messages = true
+    failed_request_tracing  = true
+    application_logs {
+      file_system_level = "Warning"
+    }
+    http_logs {
+      file_system {
+        retention_in_days = 7
+        retention_in_mb   = 35
+      }
+    }
+  }
+
   site_config {
     always_on                         = true
     ftps_state                        = "Disabled"
